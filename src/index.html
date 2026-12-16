@@ -12,6 +12,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
   <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+  <style>
+    /* Interview photo slider */
+    .media-track { display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; position:relative; }
+    .media-track::-webkit-scrollbar { display:none; }
+    .media-slide { flex:0 0 100%; scroll-snap-align:start; }
+    @media (min-width:640px) { .media-slide { flex-basis:calc((100% - 1rem) / 2); } }
+    .media-frame { position:relative; aspect-ratio:4/3; }
+    .media-empty { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.75rem; }
+    .media-frame img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  </style>
 </head>
 
 <body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300 ">
@@ -25,6 +35,7 @@
     <nav class="hidden md:flex items-center gap-2 text-sm font-medium">
       <a href="#home"      class="nav-link active">Home</a>
       <a href="#about"     class="nav-link">About Me</a>
+      <a href="#journalism"    class="nav-link">Media</a>
       <a href="#skills"    class="nav-link">Skills</a>
       <a href="#projects"  class="nav-link">Projects</a>
       <a href="#education" class="nav-link">Education</a>
@@ -52,6 +63,7 @@
   </button>
   <a href="#home"      onclick="closeMenu()" class="hover:text-sky-400 transition">Home</a>
   <a href="#about"     onclick="closeMenu()" class="hover:text-sky-400 transition">About</a>
+  <a href="#journalism"    onclick="closeMenu()" class="hover:text-sky-400 transition">Media</a>
   <a href="#skills"    onclick="closeMenu()" class="hover:text-sky-400 transition">Skills</a>
   <a href="#projects"  onclick="closeMenu()" class="hover:text-sky-400 transition">Projects</a>
   <a href="#education" onclick="closeMenu()" class="hover:text-sky-400 transition">Education</a>
@@ -204,215 +216,170 @@
 
 
 <!-- ─── CAMPUS JOURNALISM & MEDIA ─────────────────────────────── -->
-<section
-  id="journalism"
-  aria-labelledby="journalism-title"
-  class="scroll-mt-16 py-20 sm:py-24 bg-slate-50 dark:bg-slate-900"
->
+<section id="journalism" class="py-24 bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-700">
   <div class="container mx-auto px-6">
 
-    <!-- Section heading -->
-    <div class="text-center mb-14 sm:mb-16" data-aos="fade-up">
-      <p class="text-sky-700 dark:text-sky-400 text-sm font-medium tracking-widest uppercase mb-2">
-        Beyond Technology
-      </p>
-      <h2 id="journalism-title"
-          class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white">
-        Campus Journalism &amp; Media
-      </h2>
+    <div class="text-center mb-16" data-aos="fade-up">
+      <p class="text-sky-500 text-sm font-medium tracking-widest uppercase mb-2">Beyond technology</p>
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white">Campus Journalism &amp; Media</h2>
       <div class="mt-3 mx-auto w-16 h-1 bg-sky-300 rounded-full"></div>
-      <p class="mt-5 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-400">
-        Exploring stories, celebrating achievements, and giving people a
-        platform to share their voices and experiences.
-      </p>
     </div>
 
-    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
+    <div class="grid md:grid-cols-2 gap-10 items-center max-w-5xl mx-auto">
 
-      <!-- LEFT: image + activities (stays in view while the longer text scrolls on desktop) -->
-      <div class="lg:sticky lg:top-24">
-        <div data-aos="fade-right">
-
-          <figure
-            class="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl ring-1 ring-slate-200 dark:ring-slate-700
-                   bg-gradient-to-br from-sky-200 to-sky-100 dark:from-sky-900 dark:to-slate-800">
-            <img
-              src="./assets/journalism.jpg"
-              alt="Campus journalist conducting an interview at Aditya University"
-              width="1200" height="900"
-              loading="lazy" decoding="async"
-              class="absolute inset-0 h-full w-full object-cover"
-              onerror="this.remove()"
-            />
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/10 to-transparent"></div>
-            <figcaption class="absolute inset-x-5 bottom-5">
-              <p class="text-sky-300 text-xs uppercase tracking-widest font-semibold mb-1">
-                Stories That Inspire
-              </p>
-              <p class="font-display font-extrabold text-2xl text-white">
-                Voices That Matter.
-              </p>
-            </figcaption>
-          </figure>
-
-          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
-            <li class="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-600 dark:text-sky-300">
-                <i class="fa-solid fa-microphone" aria-hidden="true"></i>
-              </span>
-              <div>
-                <p class="font-semibold text-sm text-slate-900 dark:text-white">Interviews</p>
-                <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-                  Real conversations and inspiring stories.
-                </p>
-              </div>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-600 dark:text-sky-300">
-                <i class="fa-solid fa-video" aria-hidden="true"></i>
-              </span>
-              <div>
-                <p class="font-semibold text-sm text-slate-900 dark:text-white">Video Reporting</p>
-                <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-                  Campus events and university highlights.
-                </p>
-              </div>
-            </li>
-          </ul>
-
-        </div>
-      </div>
-
-      <!-- RIGHT: story + brand card -->
-      <div data-aos="fade-left" data-aos-delay="100">
-
-        <p class="text-sky-700 dark:text-sky-400 font-semibold text-sm uppercase tracking-widest mb-3">
-          My Journey as a Campus Journalist
-        </p>
-
-        <h3 class="font-display font-bold text-2xl sm:text-3xl leading-snug text-slate-900 dark:text-white mb-5">
-          Giving a Voice to Stories That Deserve to Be Heard.
-        </h3>
-
-        <div class="space-y-4 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-400">
-          <p>
-            Alongside my studies in Computer Science and Engineering, I am developing
-            my skills as a
-            <strong class="font-semibold text-slate-900 dark:text-slate-200">campus journalist, reporter, and interviewer</strong>
-            at Aditya University.
-          </p>
-
-          <p>
-            I took up campus journalism to strengthen my
-            <strong class="font-semibold text-slate-900 dark:text-slate-200">communication, public speaking, confidence, and networking</strong>.
-            Meeting different people, asking meaningful questions, and sharing
-            their experiences is one of the best ways I know to grow both
-            personally and professionally.
-          </p>
-
-          <p>
-            In my reporting, I interview students who have secured
-            <strong class="font-semibold text-slate-900 dark:text-slate-200">high-package placement offers</strong>,
-            exploring how they prepared, the challenges they faced, and the advice
-            they have for fellow students. I also speak with faculty and students
-            about academic experiences, university initiatives, achievements, and
-            campus events.
-          </p>
-
-          <p>
-            Beyond interviews, I produce video content on university activities,
-            events, and student achievements, with the aim of making educational
-            content accessible and celebrating the Aditya University community.
-          </p>
-        </div>
-
-        <!-- Founded platform -->
-        <article class="mt-8 rounded-2xl border border-sky-100 dark:border-sky-900/60 bg-white dark:bg-slate-800 p-5 sm:p-6 shadow-sm">
-
-          <div class="flex items-center gap-3 mb-4">
-            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900 text-sky-600 dark:text-sky-300">
-              <i class="fa-solid fa-tower-broadcast text-lg" aria-hidden="true"></i>
-            </span>
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-widest text-sky-700 dark:text-sky-400">
-                Founder &amp; Creator
-              </p>
-              <h4 class="font-display font-extrabold text-xl text-slate-900 dark:text-white">
-                Prosperous EFUS
-              </h4>
+      <!-- LEFT — Photo -->
+      <div data-aos="fade-right" data-aos-duration="700">
+        <div class="w-full px-4 sm:px-6">
+          <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-100 dark:border-slate-700">
+            <img src="./assets/journalism.jpg" alt="Campus journalist conducting an interview at Aditya University"
+                 class="w-full h-auto object-cover"
+                 onerror="this.parentElement.innerHTML='<div class=\'w-full h-72 img-placeholder flex flex-col items-center justify-center gap-3\'><i class=\'fa-solid fa-microphone text-sky-300 text-6xl\'></i><span class=\'text-sky-400 text-sm font-medium\'>Add Your Photo</span></div>'" />
+          </div>
+          <div class="mt-5 flex justify-center">
+            <div class="bg-sky-50 dark:bg-sky-900/40 border border-sky-100 dark:border-sky-800 rounded-full px-5 py-2 flex items-center gap-2">
+              <i class="fa-solid fa-tower-broadcast text-sky-400 text-xs" aria-hidden="true"></i>
+              <span class="text-xs font-medium text-slate-600 dark:text-slate-300">Stories That Inspire · Voices That Matter</span>
             </div>
           </div>
+        </div>
+      </div>
 
-          <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-            I founded <strong class="font-semibold text-slate-900 dark:text-white">Prosperous EFUS</strong>,
-            an independent campus media platform created to showcase inspiring
-            stories, student achievements, interviews, and university activities.
-            Starting at Aditya University, my vision is to expand the platform to
-            other universities and build a wider community where inspiring voices
-            and stories receive the recognition they deserve.
+      <!-- RIGHT — Story -->
+      <div data-aos="fade-left" data-aos-duration="700" data-aos-delay="100">
+        <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-1">My Journey as a Campus Journalist</h3>
+        <p class="text-sky-500 font-medium text-sm mb-5 tracking-wide">Campus Journalist · Reporter · Interviewer</p>
+
+        <div class="flex flex-col gap-4 text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+          <p>
+            Alongside my studies in Computer Science and Engineering, I am developing my skills as a
+            <span class="font-semibold text-slate-800 dark:text-slate-200">campus journalist, reporter, and interviewer</span>
+            at Aditya University. I took this up to strengthen my
+            <span class="font-semibold text-slate-800 dark:text-slate-200">communication, public speaking, confidence, and networking</span>.
           </p>
-
-          <p class="mt-4 font-display font-semibold text-sm text-sky-700 dark:text-sky-400">
-            Stories That Inspire. Voices That Matter.
+          <p>
+            I interview students who have secured
+            <span class="font-semibold text-slate-800 dark:text-slate-200">high-package placement offers</span>,
+            exploring how they prepared, the challenges they faced, and the advice they have for fellow students.
+            I also speak with faculty and students about university initiatives, achievements, and campus events.
           </p>
+          <p>
+            Beyond interviews, I produce video content that celebrates the Aditya University community
+            and makes educational content accessible.
+          </p>
+        </div>
 
-          <!-- Social links -->
-          <div class="mt-5 border-t border-slate-100 dark:border-slate-700 pt-5">
-            <p class="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">
-              Follow Prosperous EFUS
-            </p>
-
-            <ul class="flex flex-wrap gap-3">
-
-              <!-- Primary: YouTube -->
-              <li>
-                <a href="https://www.youtube.com/channel/UCHfodNYOe8UKUDdsNNL-adA"
-                   target="_blank" rel="noopener noreferrer"
-                   class="btn-accent inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold shadow-sm
-                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
-                  <i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch on YouTube
-                </a>
-              </li>
-
-              <!-- Instagram -->
-              <li>
-                <a href="https://www.instagram.com/prosperous_efus/"
-                   target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-600 px-4 py-2.5 text-sm font-semibold
-                          text-slate-700 dark:text-slate-200 transition hover:border-sky-300 hover:bg-sky-50 dark:hover:bg-slate-700
-                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
-                  <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram
-                </a>
-              </li>
-
-              <!-- TikTok — TODO: replace "#" with your real profile URL -->
-              <li>
-                <a href="#"
-                   target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-600 px-4 py-2.5 text-sm font-semibold
-                          text-slate-700 dark:text-slate-200 transition hover:border-sky-300 hover:bg-sky-50 dark:hover:bg-slate-700
-                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
-                  <i class="fa-brands fa-tiktok" aria-hidden="true"></i> TikTok
-                </a>
-              </li>
-
-              <!-- Facebook — TODO: replace "#" with your real page URL -->
-              <li>
-                <a href="#"
-                   target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-600 px-4 py-2.5 text-sm font-semibold
-                          text-slate-700 dark:text-slate-200 transition hover:border-sky-300 hover:bg-sky-50 dark:hover:bg-slate-700
-                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
-                  <i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook
-                </a>
-              </li>
-
-            </ul>
-          </div>
-        </article>
-
+        <p class="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-3">What I Do</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="goal-pill"><i class="fa-solid fa-microphone text-xs" aria-hidden="true"></i> Interviews</span>
+          <span class="goal-pill"><i class="fa-solid fa-video text-xs" aria-hidden="true"></i> Video Reporting</span>
+          <span class="goal-pill"><i class="fa-solid fa-calendar-days text-xs" aria-hidden="true"></i> Event Coverage</span>
+          <span class="goal-pill"><i class="fa-solid fa-trophy text-xs" aria-hidden="true"></i> Student Achievements</span>
+        </div>
       </div>
     </div>
+
+    <!-- Interview photo slider -->
+    <div id="media-slider" class="max-w-5xl mx-auto mt-16" data-aos="fade-up">
+      <div class="flex items-center justify-between gap-4 mb-5">
+        <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white">Interviewing Students</h3>
+        <div class="flex gap-2">
+          <button type="button" data-slide="prev" aria-label="Previous photo" class="w-9 h-9 flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-chevron-left text-sm"></i></button>
+          <button type="button" data-slide="toggle" aria-label="Pause slideshow" class="w-9 h-9 flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-pause text-sm"></i></button>
+          <button type="button" data-slide="next" aria-label="Next photo" class="w-9 h-9 flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-chevron-right text-sm"></i></button>
+        </div>
+      </div>
+
+      <!-- To add a photo: copy one <li> block and change the file name -->
+      <ul class="media-track">
+          <li class="media-slide">
+            <figure class="media-frame rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 img-placeholder">
+              <div class="media-empty">
+                <i class="fa-solid fa-image text-sky-300 text-4xl" aria-hidden="true"></i>
+                <span class="text-sky-500 text-sm font-medium">Interview Photo 1</span>
+              </div>
+              <img src="./assets/interview-1.jpg" alt="Interviewing a student, photo 1" loading="lazy" onerror="this.remove()" />
+            </figure>
+          </li>
+
+          <li class="media-slide">
+            <figure class="media-frame rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 img-placeholder">
+              <div class="media-empty">
+                <i class="fa-solid fa-image text-sky-300 text-4xl" aria-hidden="true"></i>
+                <span class="text-sky-500 text-sm font-medium">Interview Photo 2</span>
+              </div>
+              <img src="./assets/interview-2.jpg" alt="Interviewing a student, photo 2" loading="lazy" onerror="this.remove()" />
+            </figure>
+          </li>
+
+          <li class="media-slide">
+            <figure class="media-frame rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 img-placeholder">
+              <div class="media-empty">
+                <i class="fa-solid fa-image text-sky-300 text-4xl" aria-hidden="true"></i>
+                <span class="text-sky-500 text-sm font-medium">Interview Photo 3</span>
+              </div>
+              <img src="./assets/interview-3.jpg" alt="Interviewing a student, photo 3" loading="lazy" onerror="this.remove()" />
+            </figure>
+          </li>
+
+          <li class="media-slide">
+            <figure class="media-frame rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 img-placeholder">
+              <div class="media-empty">
+                <i class="fa-solid fa-image text-sky-300 text-4xl" aria-hidden="true"></i>
+                <span class="text-sky-500 text-sm font-medium">Interview Photo 4</span>
+              </div>
+              <img src="./assets/interview-4.jpg" alt="Interviewing a student, photo 4" loading="lazy" onerror="this.remove()" />
+            </figure>
+          </li>
+
+          <li class="media-slide">
+            <figure class="media-frame rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 img-placeholder">
+              <div class="media-empty">
+                <i class="fa-solid fa-image text-sky-300 text-4xl" aria-hidden="true"></i>
+                <span class="text-sky-500 text-sm font-medium">Interview Photo 5</span>
+              </div>
+              <img src="./assets/interview-5.jpg" alt="Interviewing a student, photo 5" loading="lazy" onerror="this.remove()" />
+            </figure>
+          </li>
+
+          <li class="media-slide">
+            <figure class="media-frame rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 img-placeholder">
+              <div class="media-empty">
+                <i class="fa-solid fa-image text-sky-300 text-4xl" aria-hidden="true"></i>
+                <span class="text-sky-500 text-sm font-medium">Interview Photo 6</span>
+              </div>
+              <img src="./assets/interview-6.jpg" alt="Interviewing a student, photo 6" loading="lazy" onerror="this.remove()" />
+            </figure>
+          </li>
+
+      </ul>
+    </div>
+
+    <!-- Founded platform -->
+    <article class="max-w-5xl mx-auto mt-10 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-sm p-6" data-aos="fade-up">
+      <p class="text-sky-500 text-xs font-medium tracking-widest uppercase mb-2">Founder &amp; Creator</p>
+      <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-3">Prosperous EFUS</h3>
+      <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400 mb-6">
+        An independent campus media platform I founded to showcase inspiring stories, student achievements,
+        interviews, and university activities. Starting at Aditya University, my vision is to expand it to
+        other universities and build a wider community where inspiring voices receive the recognition they deserve.
+      </p>
+      <div class="flex flex-wrap gap-3">
+            <a href="https://www.youtube.com/channel/UCHfodNYOe8UKUDdsNNL-adA" target="_blank" rel="noopener noreferrer" class="btn-accent px-5 py-3 rounded font-medium text-sm shadow-sm flex items-center gap-2">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch on YouTube
+            </a>
+            <a href="https://www.instagram.com/prosperous_efus/" target="_blank" rel="noopener noreferrer" class="border border-slate-300 dark:border-slate-600 px-5 py-3 rounded font-medium text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition flex items-center gap-2">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram
+            </a>
+            <!-- TODO: replace "#" with your real TikTok and Facebook URLs -->
+            <a href="#" target="_blank" rel="noopener noreferrer" class="border border-slate-300 dark:border-slate-600 px-5 py-3 rounded font-medium text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition flex items-center gap-2">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i> TikTok
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="border border-slate-300 dark:border-slate-600 px-5 py-3 rounded font-medium text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition flex items-center gap-2">
+              <i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook
+            </a>
+      </div>
+    </article>
+
   </div>
 </section>
 
@@ -914,6 +881,7 @@
     <nav class="flex flex-wrap justify-center gap-4 sm:gap-6 text-sm">
       <a href="#home"      class="hover:text-sky-400 transition">Home</a>
       <a href="#about"     class="hover:text-sky-400 transition">About</a>
+      <a href="#journalism"    class="hover:text-sky-400 transition">Media</a>
       <a href="#skills"    class="hover:text-sky-400 transition">Skills</a>
       <a href="#projects"  class="hover:text-sky-400 transition">Projects</a>
       <a href="#education" class="hover:text-sky-400 transition">Education</a>
@@ -934,5 +902,39 @@
 <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 <script src="script.js"></script>
+<script>
+  // Interview photo slider: moves one photo at a time and loops
+  (function () {
+    const slider = document.getElementById('media-slider');
+    if (!slider) return;
+    const track = slider.querySelector('.media-track');
+    const toggle = slider.querySelector('[data-slide="toggle"]');
+    let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let hovering = false;
+
+    function move(direction) {
+      const slides = track.children;
+      const step = slides[1].offsetLeft - slides[0].offsetLeft;
+      const end = track.scrollWidth - track.clientWidth;
+      let left = track.scrollLeft + direction * step;
+      if (direction > 0 && track.scrollLeft >= end - 5) left = 0;
+      if (direction < 0 && track.scrollLeft <= 5) left = end;
+      track.scrollTo({ left: left, behavior: 'smooth' });
+    }
+
+    function showState() {
+      toggle.innerHTML = '<i class="fa-solid ' + (paused ? 'fa-play' : 'fa-pause') + ' text-sm"></i>';
+      toggle.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+    }
+
+    slider.querySelector('[data-slide="prev"]').addEventListener('click', () => move(-1));
+    slider.querySelector('[data-slide="next"]').addEventListener('click', () => move(1));
+    toggle.addEventListener('click', () => { paused = !paused; showState(); });
+    track.addEventListener('mouseenter', () => { hovering = true; });
+    track.addEventListener('mouseleave', () => { hovering = false; });
+    setInterval(() => { if (!paused && !hovering && !document.hidden) move(1); }, 3000);
+    showState();
+  })();
+</script>
 </body>
 </html>
