@@ -204,124 +204,138 @@
 
 
 <!-- ─── CAMPUS JOURNALISM & MEDIA ─────────────────────────────── -->
-<section id="journalism" class="py-24 bg-slate-50 dark:bg-slate-900 md:px-16">
+<section
+  id="journalism"
+  aria-labelledby="journalism-title"
+  class="scroll-mt-16 py-20 sm:py-24 bg-slate-50 dark:bg-slate-900"
+>
   <div class="container mx-auto px-6">
 
-    <!-- Section Heading -->
-    <div class="text-center mb-16" data-aos="fade-up">
-      <p class="text-sky-500 text-sm font-medium tracking-widest uppercase mb-2">
+    <!-- Section heading -->
+    <div class="text-center mb-14 sm:mb-16" data-aos="fade-up">
+      <p class="text-sky-700 dark:text-sky-400 text-sm font-medium tracking-widest uppercase mb-2">
         Beyond Technology
       </p>
-      <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white">
-        Campus Journalism & Media
+      <h2 id="journalism-title"
+          class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white">
+        Campus Journalism &amp; Media
       </h2>
       <div class="mt-3 mx-auto w-16 h-1 bg-sky-300 rounded-full"></div>
-      <p class="text-slate-500 dark:text-slate-400 text-sm mt-5 max-w-2xl mx-auto leading-relaxed">
+      <p class="mt-5 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-400">
         Exploring stories, celebrating achievements, and giving people a
         platform to share their voices and experiences.
       </p>
     </div>
 
-    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
 
-      <!-- LEFT: Journalism Image -->
-      <div data-aos="fade-right">
-        <div class="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-700">
-          <img
-            src="./assets/journalism.jpg"
-            alt="Campus journalist conducting an interview"
-            class="w-full h-80 object-cover"
-            onerror="this.style.display='none'"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-          <div class="absolute bottom-5 left-5 right-5">
-            <p class="text-sky-300 text-xs uppercase tracking-widest font-semibold mb-2">
-              Stories That Inspire
-            </p>
-            <h3 class="font-display font-extrabold text-2xl text-white">
-              Voices That Matter.
-            </h3>
-          </div>
-        </div>
+      <!-- LEFT: image + activities (stays in view while the longer text scrolls on desktop) -->
+      <div class="lg:sticky lg:top-24">
+        <div data-aos="fade-right">
 
-        <!-- Journalism Activities -->
-        <div class="grid grid-cols-2 gap-4 mt-5">
-          <div class="bg-white dark:bg-slate-800 rounded-xl p-4 border border-slate-100 dark:border-slate-700">
-            <i class="fa-solid fa-microphone text-sky-500 text-xl mb-2"></i>
-            <p class="font-semibold text-sm text-slate-800 dark:text-white">Interviews</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Real conversations and inspiring stories.</p>
-          </div>
-          <div class="bg-white dark:bg-slate-800 rounded-xl p-4 border border-slate-100 dark:border-slate-700">
-            <i class="fa-solid fa-video text-sky-500 text-xl mb-2"></i>
-            <p class="font-semibold text-sm text-slate-800 dark:text-white">Video Reporting</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Campus events and university highlights.</p>
-          </div>
+          <figure
+            class="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl ring-1 ring-slate-200 dark:ring-slate-700
+                   bg-gradient-to-br from-sky-200 to-sky-100 dark:from-sky-900 dark:to-slate-800">
+            <img
+              src="./assets/journalism.jpg"
+              alt="Campus journalist conducting an interview at Aditya University"
+              width="1200" height="900"
+              loading="lazy" decoding="async"
+              class="absolute inset-0 h-full w-full object-cover"
+              onerror="this.remove()"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/10 to-transparent"></div>
+            <figcaption class="absolute inset-x-5 bottom-5">
+              <p class="text-sky-300 text-xs uppercase tracking-widest font-semibold mb-1">
+                Stories That Inspire
+              </p>
+              <p class="font-display font-extrabold text-2xl text-white">
+                Voices That Matter.
+              </p>
+            </figcaption>
+          </figure>
+
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+            <li class="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-600 dark:text-sky-300">
+                <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="font-semibold text-sm text-slate-900 dark:text-white">Interviews</p>
+                <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+                  Real conversations and inspiring stories.
+                </p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-600 dark:text-sky-300">
+                <i class="fa-solid fa-video" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="font-semibold text-sm text-slate-900 dark:text-white">Video Reporting</p>
+                <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+                  Campus events and university highlights.
+                </p>
+              </div>
+            </li>
+          </ul>
+
         </div>
       </div>
 
-      <!-- RIGHT: Journalism Description -->
+      <!-- RIGHT: story + brand card -->
       <div data-aos="fade-left" data-aos-delay="100">
 
-        <p class="text-sky-500 font-semibold text-sm uppercase tracking-widest mb-3">
+        <p class="text-sky-700 dark:text-sky-400 font-semibold text-sm uppercase tracking-widest mb-3">
           My Journey as a Campus Journalist
         </p>
 
-        <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-5">
+        <h3 class="font-display font-bold text-2xl sm:text-3xl leading-snug text-slate-900 dark:text-white mb-5">
           Giving a Voice to Stories That Deserve to Be Heard.
         </h3>
 
-        <div class="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-
+        <div class="space-y-4 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-400">
           <p>
-            Alongside my journey in Computer Science and Engineering,
-            I am actively developing my skills as a
-            <strong class="text-slate-800 dark:text-slate-200">
-              campus journalist, reporter, and interviewer
-            </strong>
+            Alongside my studies in Computer Science and Engineering, I am developing
+            my skills as a
+            <strong class="font-semibold text-slate-900 dark:text-slate-200">campus journalist, reporter, and interviewer</strong>
             at Aditya University.
           </p>
 
           <p>
-            My decision to pursue campus journalism is driven by my desire
-            to improve my
-            <strong class="text-slate-800 dark:text-slate-200">
-              communication skills, public speaking, confidence, and networking abilities
-            </strong>.
-            I believe that interacting with different people, asking
-            meaningful questions, and sharing their experiences is an
-            excellent way to grow both personally and professionally.
+            I took up campus journalism to strengthen my
+            <strong class="font-semibold text-slate-900 dark:text-slate-200">communication, public speaking, confidence, and networking</strong>.
+            Meeting different people, asking meaningful questions, and sharing
+            their experiences is one of the best ways I know to grow both
+            personally and professionally.
           </p>
 
           <p>
-            Through my reporting, I interview students who have secured
-            <strong class="text-slate-800 dark:text-slate-200">
-              high-package placement offers
-            </strong>,
-            exploring their preparation strategies, challenges, experiences,
-            and advice for fellow students. I also engage with faculty
-            members and students to discuss academic experiences,
-            university initiatives, achievements, and campus events.
+            In my reporting, I interview students who have secured
+            <strong class="font-semibold text-slate-900 dark:text-slate-200">high-package placement offers</strong>,
+            exploring how they prepared, the challenges they faced, and the advice
+            they have for fellow students. I also speak with faculty and students
+            about academic experiences, university initiatives, achievements, and
+            campus events.
           </p>
 
           <p>
-            Beyond interviews, I create video content covering university
-            activities, events, student achievements, and stories that
-            deserve greater visibility. My aim is to make educational
-            content accessible and help celebrate the achievements of
-            the Aditya University community.
+            Beyond interviews, I produce video content on university activities,
+            events, and student achievements, with the aim of making educational
+            content accessible and celebrating the Aditya University community.
           </p>
         </div>
 
-        <!-- Founded Platform -->
-        <div class="mt-7 p-5 rounded-2xl bg-white dark:bg-slate-800 border border-sky-100 dark:border-sky-900 shadow-sm">
+        <!-- Founded platform -->
+        <article class="mt-8 rounded-2xl border border-sky-100 dark:border-sky-900/60 bg-white dark:bg-slate-800 p-5 sm:p-6 shadow-sm">
 
-          <div class="flex items-center gap-3 mb-3">
-            <div class="w-11 h-11 rounded-xl bg-sky-100 dark:bg-sky-900 flex items-center justify-center text-sky-500">
-              <i class="fa-solid fa-tower-broadcast text-lg"></i>
-            </div>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900 text-sky-600 dark:text-sky-300">
+              <i class="fa-solid fa-tower-broadcast text-lg" aria-hidden="true"></i>
+            </span>
             <div>
-              <p class="text-xs text-sky-500 font-semibold uppercase tracking-widest">
-                Founder & Creator
+              <p class="text-xs font-semibold uppercase tracking-widest text-sky-700 dark:text-sky-400">
+                Founder &amp; Creator
               </p>
               <h4 class="font-display font-extrabold text-xl text-slate-900 dark:text-white">
                 Prosperous EFUS
@@ -329,52 +343,73 @@
             </div>
           </div>
 
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            I founded <strong class="text-slate-800 dark:text-white">Prosperous EFUS</strong>,
-            an independent campus media platform created to showcase
-            inspiring stories, student achievements, interviews, and
-            university activities. Starting at Aditya University, my
-            vision is to expand the platform to other universities and
-            create a wider community where inspiring voices and stories
-            receive the recognition they deserve.
+          <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+            I founded <strong class="font-semibold text-slate-900 dark:text-white">Prosperous EFUS</strong>,
+            an independent campus media platform created to showcase inspiring
+            stories, student achievements, interviews, and university activities.
+            Starting at Aditya University, my vision is to expand the platform to
+            other universities and build a wider community where inspiring voices
+            and stories receive the recognition they deserve.
           </p>
 
-          <p class="text-sky-500 font-semibold text-sm mt-4">
+          <p class="mt-4 font-display font-semibold text-sm text-sky-700 dark:text-sky-400">
             Stories That Inspire. Voices That Matter.
           </p>
 
-          <!-- Social Links -->
-          <div class="flex flex-wrap gap-3 mt-5">
-            <a href="https://www.youtube.com/channel/UCHfodNYOe8UKUDdsNNL-adA"
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 text-sm font-semibold hover:bg-red-100 transition">
-              <i class="fa-brands fa-youtube"></i> YouTube
-            </a>
+          <!-- Social links -->
+          <div class="mt-5 border-t border-slate-100 dark:border-slate-700 pt-5">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">
+              Follow Prosperous EFUS
+            </p>
 
-            <a href="https://www.instagram.com/debuglife5/"
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-pink-50 dark:bg-pink-950/40 text-pink-600 dark:text-pink-400 text-sm font-semibold hover:bg-pink-100 transition">
-              <i class="fa-brands fa-instagram"></i> Instagram
-            </a>
+            <ul class="flex flex-wrap gap-3">
 
-            <a href="https://www.linkedin.com/in/takundagorogodo"
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 text-sm font-semibold hover:bg-sky-100 transition">
-              <i class="fa-brands fa-linkedin"></i> LinkedIn
-            </a>
+              <!-- Primary: YouTube -->
+              <li>
+                <a href="https://www.youtube.com/channel/UCHfodNYOe8UKUDdsNNL-adA"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn-accent inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold shadow-sm
+                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
+                  <i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch on YouTube
+                </a>
+              </li>
+
+              <!-- Instagram -->
+              <li>
+                <a href="https://www.instagram.com/prosperous_efus/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-600 px-4 py-2.5 text-sm font-semibold
+                          text-slate-700 dark:text-slate-200 transition hover:border-sky-300 hover:bg-sky-50 dark:hover:bg-slate-700
+                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram
+                </a>
+              </li>
+
+              <!-- TikTok — TODO: replace "#" with your real profile URL -->
+              <li>
+                <a href="#"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-600 px-4 py-2.5 text-sm font-semibold
+                          text-slate-700 dark:text-slate-200 transition hover:border-sky-300 hover:bg-sky-50 dark:hover:bg-slate-700
+                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
+                  <i class="fa-brands fa-tiktok" aria-hidden="true"></i> TikTok
+                </a>
+              </li>
+
+              <!-- Facebook — TODO: replace "#" with your real page URL -->
+              <li>
+                <a href="#"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-600 px-4 py-2.5 text-sm font-semibold
+                          text-slate-700 dark:text-slate-200 transition hover:border-sky-300 hover:bg-sky-50 dark:hover:bg-slate-700
+                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-800">
+                  <i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook
+                </a>
+              </li>
+
+            </ul>
           </div>
-
-        </div>
-
-        <!-- CTA -->
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a href="https://www.youtube.com/channel/UCHfodNYOe8UKUDdsNNL-adA"
-             target="_blank" rel="noopener noreferrer"
-             class="btn-accent px-5 py-3 rounded-lg font-semibold text-sm flex items-center gap-2 shadow-md">
-            <i class="fa-brands fa-youtube"></i>
-            Watch My Interviews
-          </a>
-        </div>
+        </article>
 
       </div>
     </div>
